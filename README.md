@@ -12,7 +12,7 @@ Starter assets for a Snowflake governed agent hackathon: read only, audited agen
 
 | Folder | Chapter |
 |---|---|
-| [`deck/`](deck/) | The session slides (open the HTML file in a browser) |
+| [`deck/`](deck/) | The session slides as a PDF |
 | [`setup/`](setup/) | Admin scripts, run live in Chapter 1 (plus a short list to do beforehand) |
 | [`chapter1/`](chapter1/) | Access Controls: the admin runs the setup live, before anything connects |
 | [`chapter2/`](chapter2/) | Connect CoCo to Your Data: Snowflake, GitHub, Datadog |
