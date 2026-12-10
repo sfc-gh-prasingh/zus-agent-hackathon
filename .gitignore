@@ -1,0 +1,20 @@
+# Never commit data or results
+*.csv
+*.parquet
+*.xlsx
+*.json.gz
+results/
+exports/
+
+# Local config and credentials
+.env
+*.pem
+*.p8
+config.toml
+connections.toml
+
+# Editor and OS
+.DS_Store
+.vscode/
+.idea/
+__pycache__/

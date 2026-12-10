@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SYNTHETIC TEST DATA. Not a real patient. Generated for a Snowflake hackathon. -->
+<ClinicalDocument xmlns="urn:hl7-org:v3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <realmCode code="US"/>
+  <typeId root="2.16.840.1.113883.1.3" extension="POCD_HD000040"/>
+  <templateId root="2.16.840.1.113883.10.20.22.1.1" extension="2015-08-01"/>
+  <templateId root="2.16.840.1.113883.10.20.22.1.2" extension="2015-08-01"/>
+  <id root="2.16.840.1.113883.19.5.2" extension="B-2001"/>
+  <code code="34133-9" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Continuity of Care Document"/>
+  <title>Continuity of Care Document</title>
+  <effectiveTime value="20261120"/>
+  <confidentialityCode code="N" codeSystem="2.16.840.1.113883.5.25"/>
+  <recordTarget><patientRole>
+    <id root="2.16.840.1.113883.19.5.99999" extension="SYN-0002"/>
+    <patient>
+      <name><given>Blake</given><family>Testpatient</family></name>
+      <administrativeGenderCode code="M" codeSystem="2.16.840.1.113883.5.1"/>
+      <birthTime value="19751215"/>
+    </patient>
+  </patientRole></recordTarget>
+  <author><time value="20261120"/><assignedAuthor><id root="2.16.840.1.113883.19.5.2"/>
+    <representedOrganization><id root="2.16.840.1.113883.19.5.2"/><name>Synthetic Clinic B</name></representedOrganization>
+  </assignedAuthor></author>
+  <custodian><assignedCustodian><representedCustodianOrganization><id root="2.16.840.1.113883.19.5.2"/><name>Synthetic Clinic B</name></representedCustodianOrganization></assignedCustodian></custodian>
+  <component>
+    <structuredBody>
+    <component>
+      <section>
+        <templateId root="2.16.840.1.113883.10.20.22.2.1.1" extension="2015-08-01"/>
+        <code code="10160-0" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Medications"/>
+        <title>Medications</title>
+        <text><list><item>Synthetic metformin 500 MG Oral Tablet</item><item>Synthetic lisinopril 10 MG Oral Tablet</item></list></text>
+        <entry typeCode="DRIV"><substanceAdministration classCode="SBADM" moodCode="EVN">
+          <templateId root="2.16.840.1.113883.10.20.22.4.16" extension="2014-06-09"/>
+          <statusCode code="active"/>
+          <consumable><manufacturedProduct classCode="MANU"><manufacturedMaterial>
+            <code code="860975" codeSystem="2.16.840.1.113883.6.88" codeSystemName="RxNorm" displayName="Synthetic metformin 500 MG Oral Tablet"/>
+          </manufacturedMaterial></manufacturedProduct></consumable>
+        </substanceAdministration></entry><entry typeCode="DRIV"><substanceAdministration classCode="SBADM" moodCode="EVN">
+          <templateId root="2.16.840.1.113883.10.20.22.4.16" extension="2014-06-09"/>
+          <statusCode code="active"/>
+          <consumable><manufacturedProduct classCode="MANU"><manufacturedMaterial>
+            <code code="314076" codeSystem="2.16.840.1.113883.6.88" codeSystemName="RxNorm" displayName="Synthetic lisinopril 10 MG Oral Tablet"/>
+          </manufacturedMaterial></manufacturedProduct></consumable>
+        </substanceAdministration></entry>
+      </section>
+    </component>
+    <component>
+      <section>
+        <templateId root="2.16.840.1.113883.10.20.22.2.5.1" extension="2015-08-01"/>
+        <code code="11450-4" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Problems"/>
+        <title>Problems</title>
+        <text><list><item>Hypertensive disorder</item><item>Diabetes mellitus type 2</item><item>Hyperlipidemia</item></list></text>
+        <entry><observation classCode="OBS" moodCode="EVN">
+          <code code="38341003" codeSystem="2.16.840.1.113883.6.96" displayName="Hypertensive disorder"/>
+          <statusCode code="completed"/><value xsi:type="CD" code="38341003" codeSystem="2.16.840.1.113883.6.96" displayName="Hypertensive disorder"/>
+        </observation></entry><entry><observation classCode="OBS" moodCode="EVN">
+          <code code="44054006" codeSystem="2.16.840.1.113883.6.96" displayName="Diabetes mellitus type 2"/>
+          <statusCode code="completed"/><value xsi:type="CD" code="44054006" codeSystem="2.16.840.1.113883.6.96" displayName="Diabetes mellitus type 2"/>
+        </observation></entry><entry><observation classCode="OBS" moodCode="EVN">
+          <code code="55822004" codeSystem="2.16.840.1.113883.6.96" displayName="Hyperlipidemia"/>
+          <statusCode code="completed"/><value xsi:type="CD" code="55822004" codeSystem="2.16.840.1.113883.6.96" displayName="Hyperlipidemia"/>
+        </observation></entry>
+      </section>
+    </component>
+    <component>
+      <section>
+        <templateId root="2.16.840.1.113883.10.20.22.2.6.1" extension="2015-08-01"/>
+        <code code="48765-2" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Allergies and Intolerances"/>
+        <title>Allergies and Intolerances</title>
+        <text><list><item>Penicillin G</item><item>Codeine</item></list></text>
+        <entry><observation classCode="OBS" moodCode="EVN">
+          <code code="7980" codeSystem="2.16.840.1.113883.6.96" displayName="Penicillin G"/>
+          <statusCode code="completed"/><value xsi:type="CD" code="7980" codeSystem="2.16.840.1.113883.6.96" displayName="Penicillin G"/>
+        </observation></entry><entry><observation classCode="OBS" moodCode="EVN">
+          <code code="2670" codeSystem="2.16.840.1.113883.6.96" displayName="Codeine"/>
+          <statusCode code="completed"/><value xsi:type="CD" code="2670" codeSystem="2.16.840.1.113883.6.96" displayName="Codeine"/>
+        </observation></entry>
+      </section>
+    </component>
+    </structuredBody>
+  </component>
+</ClinicalDocument>
